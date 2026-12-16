@@ -168,3 +168,21 @@ We welcome contributions from everyone! Here's how you can help:
 7. Open a Pull Request
 
 Please read [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
+
+
+## API Reference
+
+Full API documentation is available at:
+
+- **Production**: https://openpuck.example.com/api/docs
+- **Local dev**: `http://localhost:8080/v3/api-docs`
+
+### Quick Examples
+```bash
+# Get items
+curl -H 'Authorization: Bearer $TOKEN' https://openpuck.example.com/api/v1/items
+
+# Create item
+curl -X POST -H 'Content-Type: application/json' \
+  -d '{"name":"test"}' https://openpuck.example.com/api/v1/items
+```
